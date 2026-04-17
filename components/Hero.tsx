@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { ArrowRight, Download, User, ShieldCheck, RefreshCw, Trash2, Zap, Signal, Settings } from 'lucide-react';
 import { PROFILE } from '../constants';
+import { getDirectImageUrl } from '../utils';
 
 const Hero: React.FC = () => {
   const [userImage, setUserImage] = useState<string | null>(null);
@@ -9,18 +10,6 @@ const Hero: React.FC = () => {
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const STORAGE_KEY = 'profile.jpg';
-
-  const getDirectImageUrl = (url: string) => {
-    if (!url) return null;
-    if (url.includes('drive.google.com')) {
-      const match = url.match(/\/d\/([^/]+)/) || url.match(/id=([^&]+)/);
-      if (match && match[1]) {
-        const fileId = match[1];
-        return `https://drive.google.com/thumbnail?id=${fileId}&sz=w1200`;
-      }
-    }
-    return url;
-  };
 
   useEffect(() => {
     const savedImage = localStorage.getItem(STORAGE_KEY);

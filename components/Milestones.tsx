@@ -10,6 +10,7 @@ import {
   FileCheck
 } from 'lucide-react';
 import { MILESTONES } from '../constants';
+import { getDirectImageUrl } from '../utils';
 
 const MilestoneIcon: React.FC<{ name: string; size?: number }> = ({ name, size = 24 }) => {
   switch (name) {
@@ -23,6 +24,10 @@ const MilestoneIcon: React.FC<{ name: string; size?: number }> = ({ name, size =
 
 const Milestones: React.FC = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
+
+  const handleImageClick = (imageUrl: string) => {
+    setSelectedImage(getDirectImageUrl(imageUrl));
+  };
 
   return (
     <section id="milestones" className="py-24 bg-white dark:bg-slate-950">
@@ -83,7 +88,7 @@ const Milestones: React.FC = () => {
                   </p>
 
                   <button 
-                    onClick={() => setSelectedImage(milestone.image)}
+                    onClick={() => handleImageClick(milestone.image)}
                     className="inline-flex items-center px-5 py-2.5 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-bold rounded-xl hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 transition-all shadow-sm group/btn text-[10px] uppercase tracking-wider"
                   >
                     Expand
@@ -98,10 +103,10 @@ const Milestones: React.FC = () => {
                       <span className="text-white text-sm font-semibold tracking-wider bg-black/20 backdrop-blur-md px-4 py-2 rounded-full border border-white/20">Click to enlarge</span>
                     </div>
                     <img 
-                      src={milestone.image} 
+                      src={getDirectImageUrl(milestone.image)} 
                       alt={milestone.title}
                       referrerPolicy="no-referrer"
-                      onClick={() => setSelectedImage(milestone.image)}
+                      onClick={() => handleImageClick(milestone.image)}
                       className="w-full h-full object-cover cursor-pointer transition-transform duration-1000 group-hover/img-cont:scale-105"
                     />
                   </div>
@@ -111,10 +116,10 @@ const Milestones: React.FC = () => {
                       {milestone.additionalImages.map((img, idx) => (
                         <div key={idx} className="relative overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 shadow-xl group/sub-img aspect-video">
                           <img 
-                            src={img} 
+                            src={getDirectImageUrl(img)} 
                             alt={`${milestone.title} additional ${idx}`}
                             referrerPolicy="no-referrer"
-                            onClick={() => setSelectedImage(img)}
+                            onClick={() => handleImageClick(img)}
                             className="w-full h-full object-cover cursor-pointer transition-transform duration-500 group-hover/sub-img:scale-110"
                           />
                         </div>

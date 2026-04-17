@@ -325,7 +325,7 @@ export const MILESTONES: Milestone[] = [
     title: "Certificate of Contribution – IEEE ECCE 2025",
     description: "Honored for the presentation of research on 'Performance Analysis of a Transformer Utilizing Medium Frequency Metglas 2605SA1 and Soft Iron Cores with Litz Wire Windings' at the 4th ECCE in Bangladesh.",
     icon: "Award",
-    image: "/ECCE.png",
+    image: "https://drive.google.com/file/d/13z4rswaJ9-EBIeQLg8bDwKZUHUc-plCz/view?usp=sharing",
     featured: true
   },
   {
@@ -333,14 +333,14 @@ export const MILESTONES: Milestone[] = [
     title: "Certificate of Presentation – ICTMIM-2026",
     description: "Recognition for presenting the research paper 'Numerical SCAPS Comparison of Sb2Se3 and SnSe Thin-Film Solar Cells' at the 6th International Conference on Trends in Material Science (ICTMIM) in Tamil Nadu, India.",
     icon: "Presentation",
-    image: "/india.png"
+    image: "https://drive.google.com/file/d/1Wt3mHGXFs3Bmht8nVGJ4L4CD6DTGKJE_/view?usp=drive_link"
   },
   {
     id: "m3",
     title: "Certificate of Appreciation – IEEE PEEIACON 2025",
     description: "Acknowledged for authoring the research piece 'Comparative Analysis of 1 MW Utility-Scale Solar PV Systems for Optimal Regional Deployment in Bangladesh' at Southeast University, Dhaka.",
     icon: "Trophy",
-    image: "/Pecion.png",
+    image: "https://drive.google.com/file/d/16s8QO2NZBhY_F-ofs_kjuO4QX13UcsgE/view?usp=sharing",
     featured: true
   },
   {
@@ -348,7 +348,7 @@ export const MILESTONES: Milestone[] = [
     title: "Technical Session & Appreciation – IEEE WIECON-ECE 2025",
     description: "Honored with a Certificate of Appreciation for technical contributions at the 11th IEEE International WIE Conference (WIECON-ECE) held in Cox's Bazar.",
     icon: "Mic",
-    image: "/Weicon.jpeg",
+    image: "https://drive.google.com/file/d/1blbBRY4zMAITOjPZvu5cZTRnDYx6Bg2W/view?usp=drive_link",
     additionalImages: ["/certificate.jpeg"],
     featured: true
   },
