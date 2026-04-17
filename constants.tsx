@@ -37,7 +37,7 @@ export const PROFILE = {
    * Paste your Google Drive link or direct image URL below.
    * Note: The website will automatically fix Google Drive links to show the image.
    */
-  profileImage: "/profile.jpg" 
+  profileImage: "https://drive.google.com/file/d/1q5cAGHj2AR5fWxvv5C6adQvX3FHFBq1Q/view?usp=sharing" 
 };
 
 export const PUBLICATIONS: Publication[] = [
@@ -349,7 +349,7 @@ export const MILESTONES: Milestone[] = [
     description: "Honored with a Certificate of Appreciation for technical contributions at the 11th IEEE International WIE Conference (WIECON-ECE) held in Cox's Bazar.",
     icon: "Mic",
     image: "https://drive.google.com/file/d/1blbBRY4zMAITOjPZvu5cZTRnDYx6Bg2W/view?usp=drive_link",
-    additionalImages: ["/certificate.jpeg"],
+    additionalImages: ["https://drive.google.com/file/d/1I8EKTeTBLzBXnjQwL5tTV1-aac8rB7mn/view?usp=sharing"],
     featured: true
   },
   {
@@ -357,27 +357,27 @@ export const MILESTONES: Milestone[] = [
     title: "Workshop on IoT & Connectivity – ElectronicsBee",
     description: "Participated in a workshop on 'Journey into Connectivity: From Microcontrollers to IoT with JRC Board' conducted by FronTech Ltd.",
     icon: "Award",
-    image: "/bee.png"
+    image: "https://drive.google.com/file/d/1iWuKoXfja9CmN0ne4TARfMTzh_VqgKgf/view?usp=sharing"
   },
   {
     id: "m6",
     title: "Industrial Technology Training – TICI Polash",
     description: "Successfully completed industrial training on 'Electrical Engineering & Instrumentation' at the Training Institute for Chemical Industries (TICI).",
     icon: "FileCheck",
-    image: "/tici.png"
+    image: "https://drive.google.com/file/d/1R5O6OeUYViDLaF80z9xCCLJGtLgn9sG_/view?usp=sharing"
   },
   {
     id: "m7",
     title: "Industrial Automation Engineering – Ulterior Engineering",
     description: "Certificate of Participation for completing a workshop on 'Industrial Automation Engineering' conducted by Ulterior Engineering.",
     icon: "Award",
-    image: "/ultero.png"
+    image: "https://drive.google.com/file/d/1CPeWoQvYR7Ox9FyacpLluqZ3fBdNR8Kx/view?usp=sharing"
   },
   {
     id: "m8",
     title: "Basics of Machine Learning Algorithms – UniAthena",
     description: "Successfully completed the course delivered by UniAthena in partnership with Cambridge International Qualifications, UK, covering fundamental ML algorithms.",
     icon: "Award",
-    image: "/Machine learning.jpeg"
+    image: "https://drive.google.com/file/d/1UZgTHEYAjkVynB0I1g1tzSngRRu_gyou/view?usp=sharing"
   }
 ];
