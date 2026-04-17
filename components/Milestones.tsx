@@ -63,7 +63,7 @@ const Milestones: React.FC = () => {
             >
               <div className={`flex flex-col gap-8 md:items-start ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
                 {/* Content Side - Smaller Focus */}
-                <div className="w-full md:w-4/12 lg:w-3/12 space-y-4">
+                <div className="w-full md:w-3/12 space-y-4">
                   <div className="flex items-center gap-3 mb-4">
                     <div className={`p-3 rounded-xl shadow-inner transition-transform duration-500 group-hover:scale-110 ${
                       index % 2 === 0 
@@ -74,26 +74,26 @@ const Milestones: React.FC = () => {
                     </div>
                   </div>
                   
-                  <h3 className="text-xl md:text-2xl font-bold text-slate-900 dark:text-white mb-3 leading-tight tracking-tight group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors duration-500">
+                  <h3 className="text-lg md:text-xl font-bold text-slate-900 dark:text-white mb-2 leading-tight tracking-tight group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors duration-500">
                     {milestone.title}
                   </h3>
                   
-                  <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed mb-6 opacity-80 group-hover:opacity-100 transition-opacity duration-500 font-medium">
+                  <p className="text-slate-600 dark:text-slate-400 text-xs md:text-sm leading-relaxed mb-6 opacity-80 group-hover:opacity-100 transition-opacity duration-500 font-medium">
                     {milestone.description}
                   </p>
 
                   <button 
                     onClick={() => setSelectedImage(milestone.image)}
-                    className="inline-flex items-center px-6 py-3 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-bold rounded-xl hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 transition-all shadow-sm group/btn text-sm"
+                    className="inline-flex items-center px-5 py-2.5 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-bold rounded-xl hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 transition-all shadow-sm group/btn text-[10px] uppercase tracking-wider"
                   >
-                    View Full
-                    <Maximize2 size={16} className="ml-2 group-hover/btn:rotate-12 transition-transform" />
+                    Expand
+                    <Maximize2 size={12} className="ml-2 group-hover/btn:rotate-12 transition-transform" />
                   </button>
                 </div>
 
                 {/* Image Side - Main Focus (Larger) */}
-                <div className="w-full md:w-8/12 lg:w-9/12 space-y-6">
-                  <div className="relative overflow-hidden rounded-[2rem] border border-slate-200 dark:border-slate-800 shadow-2xl group/img-cont aspect-[16/10]">
+                <div className="w-full md:w-9/12 space-y-6">
+                  <div className="relative overflow-hidden rounded-[2.5rem] border border-slate-200 dark:border-slate-800 shadow-2xl group/img-cont aspect-video">
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 to-transparent z-10 opacity-0 group-hover/img-cont:opacity-100 transition-opacity flex items-end p-6">
                       <span className="text-white text-sm font-semibold tracking-wider bg-black/20 backdrop-blur-md px-4 py-2 rounded-full border border-white/20">Click to enlarge</span>
                     </div>

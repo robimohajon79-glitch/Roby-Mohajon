@@ -37,7 +37,7 @@ export const PROFILE = {
    * Paste your Google Drive link or direct image URL below.
    * Note: The website will automatically fix Google Drive links to show the image.
    */
-  profileImage: "https://drive.google.com/file/d/1VQSrVSzzlhiLAxy8-ksD4hdhCaGX3p-u/view?usp=drive_link" 
+  profileImage: "/profile.jpg" 
 };
 
 export const PUBLICATIONS: Publication[] = [
@@ -154,7 +154,7 @@ export const PUBLICATIONS: Publication[] = [
   {
     id: "pub8",
     title: "Efficiency enhancement and cost analysis of a low-frequency induction motor using Metglas stator core: a comparative study with traditional designs",
-    venue: "International Journal of Emerging Electric Power Systems-Q4 (0.7)",
+    venue: "International Journal of Emerging Electric Power Systems",
     year: "2026",
     abstract: "This study investigates the efficiency improvements and economic viability of low-frequency induction motors utilizing Metglas stator cores. Through a comparative analysis with traditional motor designs, the research highlights significant loss reduction and enhanced performance characteristics for industrial applications.",
     doi: "https://doi.org/10.1515/ijeeps-2025-0428",
@@ -325,7 +325,7 @@ export const MILESTONES: Milestone[] = [
     title: "Certificate of Contribution – IEEE ECCE 2025",
     description: "Honored for the presentation of research on 'Performance Analysis of a Transformer Utilizing Medium Frequency Metglas 2605SA1 and Soft Iron Cores with Litz Wire Windings' at the 4th ECCE in Bangladesh.",
     icon: "Award",
-    image: "/components/ECCE.png",
+    image: "/ECCE.png",
     featured: true
   },
   {
@@ -349,7 +349,7 @@ export const MILESTONES: Milestone[] = [
     description: "Honored with a Certificate of Appreciation for technical contributions at the 11th IEEE International WIE Conference (WIECON-ECE) held in Cox's Bazar.",
     icon: "Mic",
     image: "/Weicon.jpeg",
-    additionalImages: ["/components/certificate.jpeg"],
+    additionalImages: ["/certificate.jpeg"],
     featured: true
   },
   {
