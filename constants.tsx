@@ -321,11 +321,28 @@ export const TECH_STACK = [
 
 export const MILESTONES: Milestone[] = [
   {
-    id: "m1",
-    title: "Certificate of Contribution – IEEE ECCE 2025",
-    description: "Honored for the presentation of research on 'Performance Analysis of a Transformer Utilizing Medium Frequency Metglas 2605SA1 and Soft Iron Cores with Litz Wire Windings' at the 4th ECCE in Bangladesh.",
-    icon: "Award",
-    image: "https://drive.google.com/file/d/13z4rswaJ9-EBIeQLg8bDwKZUHUc-plCz/view?usp=sharing",
+    id: "m16",
+    title: "Best Presenter Award – IEEE QPAIN 2026",
+    description: "Received the prestigious Best Presenter Award at the 2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN) for excellence in research presentation.",
+    icon: "Trophy",
+    image: "https://drive.google.com/file/d/1nhMriC_m0gRHym6qwLisWHdmP9Fi5q6Z/view?usp=sharing",
+    featured: true
+  },
+  {
+    id: "m17",
+    title: "Professional Solar PV Power Plant Design – Ulterior Engineering",
+    description: "Successfully completed an intensive 51-hour professional training program specializing in solar power plant design, covering on-grid/off-grid systems and advanced simulations utilizing PVsyst and 3D modeling with SketchUp.",
+    icon: "Zap",
+    image: "https://drive.google.com/file/d/1p271lRygD_mYh3W97a4U45RmnTumYNCO/view?usp=sharing",
+    featured: true
+  },
+  {
+    id: "m4",
+    title: "Technical Session & Appreciation – IEEE WIECON-ECE 2025",
+    description: "Honored with a Certificate of Appreciation for technical contributions at the 11th IEEE International WIE Conference (WIECON-ECE) held in Cox's Bazar.",
+    icon: "Mic",
+    image: "https://drive.google.com/file/d/1blbBRY4zMAITOjPZvu5cZTRnDYx6Bg2W/view?usp=drive_link",
+    additionalImages: ["https://drive.google.com/file/d/1I8EKTeTBLzBXnjQwL5tTV1-aac8rB7mn/view?usp=sharing"],
     featured: true
   },
   {
@@ -341,15 +358,6 @@ export const MILESTONES: Milestone[] = [
     description: "Acknowledged for authoring the research piece 'Comparative Analysis of 1 MW Utility-Scale Solar PV Systems for Optimal Regional Deployment in Bangladesh' at Southeast University, Dhaka.",
     icon: "Trophy",
     image: "https://drive.google.com/file/d/16s8QO2NZBhY_F-ofs_kjuO4QX13UcsgE/view?usp=sharing",
-    featured: true
-  },
-  {
-    id: "m4",
-    title: "Technical Session & Appreciation – IEEE WIECON-ECE 2025",
-    description: "Honored with a Certificate of Appreciation for technical contributions at the 11th IEEE International WIE Conference (WIECON-ECE) held in Cox's Bazar.",
-    icon: "Mic",
-    image: "https://drive.google.com/file/d/1blbBRY4zMAITOjPZvu5cZTRnDYx6Bg2W/view?usp=drive_link",
-    additionalImages: ["https://drive.google.com/file/d/1I8EKTeTBLzBXnjQwL5tTV1-aac8rB7mn/view?usp=sharing"],
     featured: true
   },
   {
@@ -379,5 +387,57 @@ export const MILESTONES: Milestone[] = [
     description: "Successfully completed the course delivered by UniAthena in partnership with Cambridge International Qualifications, UK, covering fundamental ML algorithms.",
     icon: "Award",
     image: "https://drive.google.com/file/d/1UZgTHEYAjkVynB0I1g1tzSngRRu_gyou/view?usp=sharing"
+  },
+  {
+    id: "m9",
+    title: "Certificate of Presentation – IEEE QPAIN 2026 (Paper 622)",
+    description: "Presented research on 'A Vertical Bifacial Agrivoltaic System for Tropical Climates: 3D Crop-Level Validation and Techno-Economic Performance' at the IEEE 2nd QPAIN Conference in CUET, Bangladesh.",
+    icon: "Mic",
+    image: "https://drive.google.com/file/d/1RGl5QH9jgjLoqalI3KKjkQ-knIT2ClJw/view?usp=sharing",
+    featured: true
+  },
+  {
+    id: "m10",
+    title: "Certificate of Presentation – IEEE QPAIN 2026 (Paper 649)",
+    description: "Presented the study 'Bio-Carbon Nano-Interlayer Thickness Engineering for Interface Recombination Suppression in Lead-Free Tin Perovskite Solar Cells' at IEEE QPAIN 2026.",
+    icon: "Presentation",
+    image: "https://drive.google.com/file/d/13jU8Sx_kAUThZmLfjPWV5HJjzbLzlNVe/view?usp=sharing"
+  },
+  {
+    id: "m11",
+    title: "Certificate of Presentation – IEEE QPAIN 2026 (Paper 656)",
+    description: "Successful presentation of the paper 'Fully Off-Grid Solar PV-Battery EV Charging Hub Design, Energy Yield, and Economic Robustness' exploring zero-emission transport solutions.",
+    icon: "Mic",
+    image: "https://drive.google.com/file/d/1mB_YAyX6ivDlzqLG2NyrTsYBRuY4iHyQ/view?usp=sharing",
+    featured: true
+  },
+  {
+    id: "m12",
+    title: "Certificate of Presentation – IEEE QPAIN 2026 (Paper 706)",
+    description: "Presented the research 'A Dual-Function Photovoltaic Noise-Barrier System for High-Traffic Tropical Highways' focusing on sustainable transportation infrastructure.",
+    icon: "Presentation",
+    image: "https://drive.google.com/file/d/18ghtrXBEw-Qlt6TRcTcueKLGZ8WVqT4U/view?usp=sharing"
+  },
+  {
+    id: "m13",
+    title: "Certificate of Presentation – IEEE QPAIN 2026 (Paper 864)",
+    description: "Contribution to the research 'Performance and Economic Evaluation of Wave Energy Systems in Estuarine Zones' presented at the IEEE QPAIN 2026 conference.",
+    icon: "Mic",
+    image: "https://drive.google.com/file/d/1HgL84TR72P56A9YlAu1psseWAiPXakcT/view?usp=sharing"
+  },
+  {
+    id: "m14",
+    title: "Certificate of Presentation – IEEE QPAIN 2026 (Paper 1065)",
+    description: "Presented experimental evaluations in the paper 'Experimental Evaluation of Coupled Thermal and Angular Effects in a Water-Cooled Single-Axis Tracked PV System'.",
+    icon: "Presentation",
+    image: "https://drive.google.com/file/d/1HgL84TR72P56A9YlAu1psseWAiPXakcT/view?usp=sharing"
+  },
+  {
+    id: "m15",
+    title: "Certificate of Presentation – IEEE QPAIN 2026 (Paper 2048)",
+    description: "Honored for the presentation of 'Performance Superiority of Amorphous Stator Cores in Conventional 50 Hz Induction Motors' as the lead researcher at QPAIN 2026.",
+    icon: "Mic",
+    image: "https://drive.google.com/file/d/1dYBCngebzb-c8Iv_b_2n-OcBNG0sWVbL/view?usp=sharing",
+    featured: true
   }
 ];
