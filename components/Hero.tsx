@@ -88,10 +88,15 @@ const Hero: React.FC = () => {
                 Research Portfolio
                 <ArrowRight className="ml-3 group-hover:translate-x-1.5 transition-transform" />
               </a>
-              <button className="w-full sm:w-auto px-10 py-5 bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-800 hover:border-blue-500/50 font-bold rounded-2xl transition-all flex items-center justify-center group text-base text-slate-600 dark:text-slate-400">
+              <a 
+                href={PROFILE.cvLink} 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="w-full sm:w-auto px-10 py-5 bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-800 hover:border-blue-500/50 font-bold rounded-2xl transition-all flex items-center justify-center group text-base text-slate-600 dark:text-slate-400"
+              >
                 <Download className="mr-3 w-4 h-4" />
                 Curriculum Vitae
-              </button>
+              </a>
             </div>
 
             </div>

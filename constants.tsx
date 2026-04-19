@@ -30,6 +30,7 @@ export const PROFILE = {
   github: "https://github.com/robymohajon",
   researchgate: "https://www.researchgate.net/profile/Roby-Mohajon",
   googlescholar: "https://scholar.google.com/citations?user=M8B-KHsAAAAJ&hl=en",
+  cvLink: "https://drive.google.com/file/d/1ImRr5Cb29O6V4p3XnMFXIsdqLLnhyrUm/view?usp=sharing",
   summary: "I am a B.Sc. graduate in Electrical and Electronic Engineering, currently preparing for Ph.D. applications, with a research focus on renewable energy systems, power electronics, and sustainable technologies. My academic interests include electrical machines, power systems, and the integration of machine learning techniques for modeling and improving system performance. I am particularly interested in interdisciplinary approaches that combine electrical engineering with computational methods to address challenges in modern energy systems. My experience involves simulation-based analysis and research-oriented problem solving in energy and electrical systems. I aim to further develop my research capabilities through Ph.D. studies in Electrical Engineering or Electrical & Computer Engineering, with a focus on sustainable and intelligent energy solutions.",
   
   /**
@@ -164,7 +165,7 @@ export const PUBLICATIONS: Publication[] = [
   {
     id: "pub5",
     title: "A High-Efficiency Radial Flux Generator Using Finemet and Soft Magnetic Composite Materials: Performance and Techno-Economic Comparison with Conventional Aerospace Designs",
-    venue: "Power Electronics and Drives (PEAD / IF: 1.5)",
+    venue: "Power Electronics and Drives (PEAD)",
     year: "2026",
     abstract: "A high-speed radial flux generator using Finemet stator, SMC rotor, and Litz wire windings achieved 59% higher output power and 60% loss reduction. Provides a lightweight and thermally stable solution for electrified aircraft systems.",
     doi: "https://doi.org/10.2478/pead-2026-0003",
@@ -194,7 +195,7 @@ export const PUBLICATIONS: Publication[] = [
   {
     id: "pub1",
     title: "A Critical Review of Development, Challenges and Techno-Economical Impacts of Floating Solar PV Systems: Bangladesh Case Study",
-    venue: "IJEEE (Springer / Q2, IF: 2.4)",
+    venue: "IJEEE (Springer)",
     year: "2024",
     abstract: "This review evaluates Floating Solar PV systems with a focus on Bangladesh. Using NASA POWER data and hydrographic surveys, the study estimates FPV could supply 15–20% of national electricity demand and reduce up to 10 million tons of CO₂ annually.",
     doi: "https://doi.org/10.57647/j.ijeee.2024.1501.03",

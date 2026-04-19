@@ -82,12 +82,17 @@ const Contact: React.FC = () => {
 
                 <div className="p-8 bg-blue-50 dark:bg-blue-900/10 rounded-3xl border border-blue-100 dark:border-blue-900/30">
                   <p className="text-sm font-medium text-blue-700 dark:text-blue-300 mb-4 italic">
-                    "I am currently open to PhD fellowships, research collaborations, and consultant roles in Renewable Energy."
+                    "I am currently seeking PhD fellowships in Electrical Engineering or Electrical & Computer Engineering, and am open to research collaborations and consultant roles in Renewable Energy."
                   </p>
-                  <button className="text-sm font-bold text-blue-600 flex items-center hover:underline">
+                  <a 
+                    href={PROFILE.cvLink} 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="text-sm font-bold text-blue-600 flex items-center hover:underline"
+                  >
                     Download Research CV
                     <ExternalLink size={14} className="ml-2" />
-                  </button>
+                  </a>
                 </div>
               </div>
             </div>

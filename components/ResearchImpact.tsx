@@ -5,7 +5,7 @@ const ResearchImpact: React.FC = () => {
   const impacts = [
     {
       icon: <Database className="text-blue-500" />,
-      title: "30+ Research Works",
+      title: "Diverse Research Works",
       desc: "Cross-disciplinary works spanning energy, AI, and sustainability."
     },
     {
@@ -42,16 +42,6 @@ const ResearchImpact: React.FC = () => {
                     <p className="text-slate-400 text-lg leading-relaxed mb-10">
                         My work focuses on bridging the gap between theoretical modeling and engineering practice. From investigating floating solar architectures to analyzing magnetic optimization, I apply data-driven frameworks for renewable systems.
                     </p>
-                    <div className="grid grid-cols-2 gap-8">
-                        <div>
-                            <p className="text-4xl font-bold text-white mb-2">30+</p>
-                            <p className="text-slate-500 uppercase tracking-tighter text-xs">Scholarly Publications</p>
-                        </div>
-                        <div>
-                            <p className="text-4xl font-bold text-white mb-2">Q2+</p>
-                            <p className="text-slate-500 uppercase tracking-tighter text-xs">Journal Impact Focus</p>
-                        </div>
-                    </div>
                 </div>
 
                 <div className="lg:w-1/2 grid grid-cols-1 md:grid-cols-2 gap-6">
