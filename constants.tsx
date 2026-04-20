@@ -231,7 +231,7 @@ export const EDUCATIONS: Education[] = [
     institution: "Barisal Engineering College, University of Dhaka",
     period: "2020 – 2025",
     gpa: "3.43",
-    thesis: "Floating Solar Power Plants in Southern Bangladesh",
+    thesis: "Evaluating the Performance and Potential of Floating Solar Power Plants in Southern Bangladesh: A Case Study of Baluhar Baor",
     description: "Specialized in Power Systems, Renewable Energy Engineering, and AI-driven control systems."
   },
   {
