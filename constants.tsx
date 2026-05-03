@@ -252,9 +252,21 @@ export const EDUCATIONS: Education[] = [
 
 export const EXPERIENCES: Experience[] = [
   {
+    id: "exp5",
+    role: "Research Supervisor",
+    company: "Advanced Solar & Energy System Lab (ASES Lab), ResearchBuddy AI (Remote)",
+    period: "April 2026 – Present",
+    description: [
+      "Leading research on AI-based solar and hybrid energy systems.",
+      "Supervising team projects on Solar PV and smart grid technologies.",
+      "Managing lab activities, research coordination, and technical development."
+    ],
+    icon: "Search"
+  },
+  {
     id: "exp1",
     role: "Lead Academic Instructor & Mentor",
-    company: "Scholars ARTs",
+    company: "Scholars ARTs (Remote)",
     period: "2025 – Present",
     description: [
       "Mentoring 100+ students in renewable energy concepts and academic writing methodologies.",

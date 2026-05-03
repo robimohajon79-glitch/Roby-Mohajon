@@ -1,10 +1,10 @@
 
 import React from 'react';
-import { Sun, GraduationCap, FileText, Zap, ChevronRight } from 'lucide-react';
+import { Sun, GraduationCap, FileText, Zap, ChevronRight, Search, Briefcase } from 'lucide-react';
 import { EXPERIENCES } from '../constants';
 
 const IconMap: { [key: string]: any } = {
-  Sun, GraduationCap, FileText, Zap
+  Sun, GraduationCap, FileText, Zap, Search, Briefcase
 };
 
 const ExperienceSection: React.FC = () => {
@@ -18,7 +18,7 @@ const ExperienceSection: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
           {EXPERIENCES.map((exp) => {
-            const Icon = IconMap[exp.icon];
+            const Icon = IconMap[exp.icon] || Briefcase;
             return (
               <div key={exp.id} className="group bg-white dark:bg-slate-900 p-8 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-xl transition-all flex flex-col h-full">
                 <div className="flex items-start justify-between mb-8">
